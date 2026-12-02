@@ -1251,6 +1251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0584-find-customer-referee](https://github.com/KamleshJayasankar/LeetCode/tree/master/0584-find-customer-referee) |
 | [0596-classes-with-at-least-5-students](https://github.com/KamleshJayasankar/LeetCode/tree/master/0596-classes-with-at-least-5-students) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/KamleshJayasankar/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/KamleshJayasankar/LeetCode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/KamleshJayasankar/LeetCode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/KamleshJayasankar/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Number Theory
