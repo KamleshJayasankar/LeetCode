@@ -1248,6 +1248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/KamleshJayasankar/LeetCode/tree/main/0175-combine-two-tables/) | Easy |
+| [0176-second-highest-salary](https://github.com/KamleshJayasankar/LeetCode/tree/master/0176-second-highest-salary) |
 | [0584-find-customer-referee](https://github.com/KamleshJayasankar/LeetCode/tree/master/0584-find-customer-referee) |
 | [0596-classes-with-at-least-5-students](https://github.com/KamleshJayasankar/LeetCode/tree/master/0596-classes-with-at-least-5-students) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/KamleshJayasankar/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
